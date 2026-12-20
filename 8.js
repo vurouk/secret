@@ -70,7 +70,7 @@ gb1.onclick = function () {
   if (foto.style.display === "block" && foto.src.includes("nnn.png")) {
     foto.style.display = "none";
   } else {
-    foto.src = "../image/nnn.png";
+    foto.src = "image/nnn.png";
     foto.style.display = "block";
   }
 };
@@ -79,7 +79,7 @@ gb2.onclick = function () {
   if (foto.style.display === "block" && foto.src.includes("iii.jpg")) {
     foto.style.display = "none";
   } else {
-    foto.src = "../image/iii.jpg";
+    foto.src = "image/iii.jpg";
     foto.style.display = "block";
   }
 };
@@ -88,7 +88,7 @@ gb3.onclick = function () {
   if (foto.style.display === "block" && foto.src.includes("ppp.png")) {
     foto.style.display = "none";
   } else {
-    foto.src = "../image/ppp.png";
+    foto.src = "image/ppp.png";
     foto.style.display = "block";
   }
 };
@@ -97,7 +97,7 @@ gb4.onclick = function () {
   if (foto.style.display === "block" && foto.src.includes("ooo.jpg")) {
     foto.style.display = "none";
   } else {
-    foto.src = "../image/ooo.jpg";
+    foto.src = "image/ooo.jpg";
     foto.style.display = "block";
   }
 };
