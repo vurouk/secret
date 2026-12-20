@@ -1,0 +1,278 @@
+body {
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+}
+button {
+  width: 16%;
+  height: 19%;
+  left: 54%;
+  top: 46%;
+  cursor: pointer;
+  z-index: 10;
+  position: fixed;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  background-image: url(/image/11.jpg);
+  background-size: 100vw 100vh;
+  background-attachment: fixed;
+  border: none;
+  border-radius: 12px;
+  filter: brightness(1.25) contrast(1);
+  box-shadow: 0 0 25px 10px rgba(160, 210, 255, 0.45);
+}
+.bg {
+  background-image: url(/image/11.jpg);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: fixed;
+  inset: 0px;
+  z-index: -1;
+  background-position: bottom center;
+  filter: blur(4px);
+}
+.os-screen {
+  display: none;
+  position: fixed;
+  background-size: contain;
+  inset: 0px;
+  z-index: 20;
+}
+.os-screen img {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+}
+.close-kn {
+  background-image: url(../image/х.jpg);
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  left: auto;
+  z-index: 30;
+  width: 40px;
+  height: 40px;
+  background-size: 160% 160%;
+  background-attachment: scroll;
+  filter: none;
+  box-shadow: none;
+}
+.internet {
+  position: fixed;
+  z-index: 30;
+  width: 6%;
+  height: 9%;
+  top: 35%;
+  left: 4%;
+  background-color: 0, 0, 0, 0;
+}
+.mus {
+  z-index: 30;
+  position: fixed;
+  width: 6%;
+  height: 11%;
+  top: 48%;
+  left: 14%;
+  background-image: none;
+  background-color: transparent;
+  box-shadow: none;
+  cursor: pointer;
+}
+.player {
+  position: fixed;
+  z-index: 40;
+  width: 550px;
+  height: auto;
+  top: 20%;
+  left: 30%;
+  display: none;
+}
+.player img {
+  width: 100%;
+  height: auto;
+}
+.mus-kn {
+  position: absolute;
+  top: 2%;
+  left: 92%;
+  width: 4%;
+  height: 4%;
+  z-index: 50;
+  background-size: 160% 160%;
+  background-attachment: scroll;
+  filter: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+.track {
+  position: absolute;
+  z-index: 50;
+  left: 3%;
+  width: 90%;
+  height: 3.3%;
+  cursor: pointer;
+}
+.t1 {
+  top: 27%;
+}
+.t2 {
+  top: 34%;
+}
+.t3 {
+  top: 41%;
+}
+.track.active {
+  background-color: rgba(10, 36, 106, 0.25);
+}
+.pic-icon {
+  position: fixed;
+  z-index: 30;
+  cursor: pointer;
+  width: 7%;
+  height: 9%;
+  top: 36%;
+  left: 13%;
+}
+.stop-btn {
+  position: absolute;
+  z-index: 50;
+  top: 87%;
+  left: 3%;
+  width: 8.5%;
+  height: 10%;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.tex {
+  position: fixed;
+  z-index: 30;
+  cursor: pointer;
+  width: 7%;
+  height: 11%;
+  top: 61%;
+  left: 13%;
+}
+.gale {
+  position: fixed;
+  z-index: 45;
+  width: 70%;
+  height: 50%;
+  left: 20%;
+  top: 5%;
+  display: none;
+}
+.gale img {
+  width: 90%;
+  height: auto;
+}
+.close-gale {
+  position: absolute;
+  z-index: 50;
+  cursor: pointer;
+  width: 3%;
+  height: 6.4%;
+  left: 86.5%;
+  top: 0.5%;
+}
+
+.gale .foto {
+  display: none;
+  position: absolute;
+  z-index: 60;
+  top: 58%;
+  left: 31%;
+  width: 53%;
+  height: 75%;
+  object-fit: cover;
+  border: 2px solid #808080;
+  cursor: pointer;
+}
+
+.g-btn {
+  position: absolute;
+  z-index: 50;
+  width: 14%;
+  height: 11%;
+  background-color: #c0c0c0;
+  border: 2px solid #ffffff;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  cursor: pointer;
+}
+
+.gb1 {
+  top: 45%;
+  left: 10%;
+}
+.gb2 {
+  top: 45%;
+  left: 33%;
+}
+.gb3 {
+  top: 45%;
+  left: 57%;
+}
+.gb4 {
+  top: 70%;
+  left: 9.7%;
+}
+.notepad {
+  display: none;
+  position: fixed;
+  z-index: 46;
+  top: 12%;
+  left: 24%;
+  width: 66%;
+  height: 74%;
+  background-color: #c0c0c0;
+  border: 3px solid #ffffff;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.note-header {
+  background-color: #000080;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 8px;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.close-note {
+  background-color: #c0c0c0;
+  color: #000000;
+  padding: 0 6px;
+  border: 2px solid #ffffff;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  cursor: pointer;
+}
+
+.note-text {
+  width: 100%;
+  height: calc(100% - 32px);
+  background-color: #ffffff;
+  color: #000000;
+  margin-top: 4px;
+  padding: 12px;
+  box-sizing: border-box;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  border: 2px solid #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+}
