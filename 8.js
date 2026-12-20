@@ -23,21 +23,21 @@ const tr1 = document.querySelector(".t1");
 const tr2 = document.querySelector(".t2");
 const tr3 = document.querySelector(".t3");
 tr1.onclick = function () {
-  musnow.src = "../mp3/mirrors.mp3";
+  musnow.src = "mirrors.mp3";
   musnow.play();
   tr1.classList.add("active");
   tr2.classList.remove("active");
   tr3.classList.remove("active");
 };
 tr2.onclick = function () {
-  musnow.src = "../mp3/retire.mp3";
+  musnow.src = "retire.mp3";
   musnow.play();
   tr1.classList.remove("active");
   tr2.classList.add("active");
   tr3.classList.remove("active");
 };
 tr3.onclick = function () {
-  musnow.src = "../mp3/nightlight.mp3";
+  musnow.src = "nightlight.mp3";
   musnow.play();
   tr1.classList.remove("active");
   tr2.classList.remove("active");
